@@ -1,41 +1,105 @@
-![Murtaza Labs — AI Systems Banner](https://raw.githubusercontent.com/MurtazaLabs/MurtazaLabs/main/Murtaza%20Labs_%20AI%20Systems%20Banner.png)
+<div align="center">
 
-# MURTAZA LABS
-### AI Systems · Intelligent Agents · Automation · Web Development
+<a href="https://github.com/MurtazaLabs">
+  <img src="assets/murtaza-labs-animated.svg" alt="Murtaza Labs — Practical AI. Thoughtful engineering." width="100%">
+</a>
 
-**Practical AI. Thoughtful engineering. Built for real work.**
+# Syed Muhammad Murtaza
+### Founder · Builder · AI & Software Engineer
 
-Murtaza Labs builds practical AI systems and software to help people and businesses work smarter. The focus is on useful tools, clear problem-solving, and solutions shaped around real workflows.
+**Building practical AI systems and thoughtful software through [Murtaza Labs](https://github.com/MurtazaLabs).**
 
-## What I Build
+[GitHub](https://github.com/MurtazaLabs) · [Repositories](https://github.com/MurtazaLabs?tab=repositories)
 
-- **AI Agents** — Task-focused agents that can work with tools and support specific workflows.
-- **Knowledge Assistants** — Assistants that help people access and work with their information.
-- **AI Companions** — Custom conversational AI characters, including voice-enabled experiences.
-- **AI Automation** — Workflows designed to reduce repetitive manual work.
-- **Web Design & Development** — Modern websites and web applications built around usability and business needs.
-
-## Engineering Principles
-
-- Start with the problem, then choose the right approach.
-- Prefer practical, understandable solutions over unnecessary complexity.
-- Document projects so others can understand how they work.
-- Handle credentials and private information carefully.
-- Be clear about capabilities, limitations, and setup requirements.
-
-## Projects
-
-I'm building and refining AI tools and software projects. Public repositories and demos will be featured here as they are ready to share.
-
-## Work With Murtaza Labs
-
-Have an AI idea, a workflow worth automating, or a website to build?
-
-I'm open to discussing projects in AI agents, knowledge assistants, automation, and web development.
-
-- **Website:** In development
-- **Contact:** [Message me on GitHub](https://github.com/MurtazaLabs)
+</div>
 
 ---
 
-*Building useful software, one system at a time.*
+## / 01 — About
+
+I build software that solves real problems — from intelligent agents and local-first assistants to automation systems and web applications.
+
+Through **Murtaza Labs**, I focus on practical engineering: clear architecture, useful capabilities, careful handling of private data, and honest documentation.
+
+```text
+FOCUS
+├── AI agents & tool-using systems
+├── Local-first assistants & AI companions
+├── Knowledge and documentation systems
+├── Workflow automation
+└── Web applications & product experiences
+```
+
+## / 02 — Selected work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [Mai — AI Companion](https://github.com/MurtazaLabs/Mai-Sakurajima-AI-Companion)
+
+A local-first AI companion platform with persistent memory, voice conversation, a character layer, and an agent/tool system.
+
+`Python` · `FastAPI` · `Voice` · `Agents`
+
+</td>
+<td width="50%" valign="top">
+
+### [Rika — Documentation Agent](https://github.com/MurtazaLabs/Rika-Documentation-Agent)
+
+A privacy-first project-intelligence assistant that indexes documentation and source code, then answers with cited file paths and line ranges.
+
+`Python` · `PostgreSQL` · `pgvector` · `Next.js`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Alex — Forex AI Agent](https://github.com/MurtazaLabs/Alex)
+
+An event-driven forex research and intelligence system. Deterministic code owns calculations and risk; the LLM supports research, explanation, and orchestration.
+
+`Python` · `FastAPI` · `PostgreSQL` · `Redis`
+
+</td>
+<td width="50%" valign="top">
+
+### [Murtaza Labs on GitHub](https://github.com/MurtazaLabs)
+
+Explore the wider collection of experiments, tools, and software projects as they become ready to share.
+
+`AI Systems` · `Automation` · `Engineering`
+
+</td>
+</tr>
+</table>
+
+## / 03 — Engineering principles
+
+- **Problem first.** Choose technology to fit the problem, not the other way around.
+- **Practical over performative.** Build understandable systems with useful outcomes.
+- **Grounded by evidence.** Document what works, what is partial, and what is still planned.
+- **Privacy matters.** Treat credentials and private information carefully.
+- **Human control.** Make permissions and consequential actions explicit.
+
+## / 04 — Current direction
+
+```text
+01  DESIGN       Understand the workflow and constraints
+02  ENGINEER     Build modular, maintainable systems
+03  VALIDATE     Test behavior and document limitations
+04  ITERATE      Refine based on real use
+```
+
+## / 05 — Connect
+
+Have an AI product idea, a workflow worth automating, or a software project to discuss?
+
+**[Open a discussion on GitHub](https://github.com/MurtazaLabs)**
+
+<div align="center">
+
+<sub>MURTAZA LABS · Practical AI. Thoughtful engineering. Built for real work.</sub>
+
+</div>
